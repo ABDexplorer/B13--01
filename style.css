@@ -1,0 +1,13 @@
+.nav {
+    display: flex;
+    gap: 50px;
+    padding: 50px;
+
+
+}
+.button{   background-color:chartreuse 
+
+}
+.button:hover{
+    background-color: grey
+}
